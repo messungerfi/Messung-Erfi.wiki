@@ -1,5 +1,3 @@
-![Messung erfi Machine](http://www.messungerfi.com/images/cockpit.jpg)
-
 **System testing** fixtures are composed of a Profile that is embedded with a number of capabilities. The Profile is designed to accommodate all instrumentation, connectivity and illumination while leaving room for expansion through addition of extra functionality. [Automated test systems](http://www.messungerfi.com/) product elneos packs a solid degree of flexibility over the fundamental elements of control and safety. In a key design feature of the product, the profile is freed up from its load-bearing function which is assigned to a connector that does the job of linking the test bench to the table. This is smart design at its effective best as the inherent job of the system is separated from the structural efficacy that is as much necessary for effortless test and measurement.
 
 **Test systems with just the right level of lighting**
